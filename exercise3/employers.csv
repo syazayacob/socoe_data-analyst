@@ -1,0 +1,451 @@
+employer_id,employer_name,sector_id,registration_number,phone_number,email,created_date
+E0001,Mega Sibu Foods Sdn Bhd,2,200701092564,014-9891298,admin@megasibufoods.com.my,2019-10-28
+E0002,Lupar Batang Foods Sdn Bhd,2,201601250934,084-671804,luparbatangfoods81@gmail.com,2017-04-21
+E0003,Bukit Bintulu Engineering Sdn Bhd,3,199801726524,086-393707,hr@bukitbintuluengineering.com.my,2020-06-27
+E0004,Delta Kuching Services Sdn Bhd,4,201001200457,082-557944,hr@deltakuchingservices.com.my,2019-09-23
+E0005,Bukit Miri Hospitality Sdn Bhd,4,201401223438,016-4341467,hr@bukitmirihospitality.com.my,2021-08-31
+E0006,Baram Rajang Plantation Sdn Bhd,1,200601801837,016-6209396,baramrajangplantat25@gmail.com,2019-04-04
+E0007,Mega Miri Foods Sdn Bhd,2,200801959155,085-317059,megamirifoods42@gmail.com,2018-03-01
+E0008,Pelita Santubong Trading Sdn Bhd,4,200201562667,082-218276,admin@pelitasantubongtrading.com.my,2012-08-10
+E0009,Bukit Miri Engineering Sdn Bhd,3,200901061221,085-491265,,2021-10-19
+E0010,Baram Mukah Estate Sdn Bhd,1,200001125591,084-304033,hr@barammukahestate.com.my,2021-03-28
+E0011,Kayan Samarahan Farm Sdn Bhd,1,201901131838,082-657194,kayansamarahanfarm9@gmail.com,2022-06-25
+E0012,Hornbill Tatau Timber Sdn Bhd,5,200401290980,018-2358560,admin@hornbilltatautimber.com.my,2016-11-05
+E0013,Sinar Borneo Manufacturing Sdn Bhd,2,199501540019,012-3552023,hr@sinarborneomanufacturing.com.my,2023-03-21
+E0014,Sungai Niah Foods Sdn Bhd,2,202201350403,016-9575180,hr@sungainiahfoods.com.my,2022-07-15
+E0015,Lupar Sibu Wood Products Sdn Bhd,2,200301483499,084-510082,luparsibuwoodprodu44@gmail.com,2020-11-18
+E0016,Tanjung Kuching Construction Sdn Bhd,3,200401713991,082-215556,hr@tanjungkuchingconstruction.com.my,2012-11-23
+E0017,Borneo Kuching Construction Sdn Bhd,3,200501637760,082-679099,hr@borneokuchingconstruction.com.my,2018-07-15
+E0018,Sinar Kuching Hospitality Sdn Bhd,4,201401503903,019-7036320,sinarkuchinghospit58@gmail.com,2015-08-06
+E0019,Mega Kenyalang Enterprise Sdn Bhd,4,200801647479,085-366095,hr@megakenyalangenterprise.com.my,2012-06-02
+E0020,Tanjung Bintulu Manufacturing Sdn Bhd,2,200501142425,086-354096,hr@tanjungbintulumanufacturing.com.my,2024-09-11
+E0021,Setia Jaya Timber Sdn Bhd,5,201401188209,014-9015351,setiajayatimber80@gmail.com,2020-07-04
+E0022,Maju Samarahan Farm Sdn Bhd,1,201301725682,082-464316,hr@majusamarahanfarm.com.my,2018-05-25
+E0023,Bukit Kuching Trading Sdn Bhd,4,200601669064,082-644222,bukitkuchingtradin2@gmail.com,2012-05-05
+E0024,Kayan Betong Oil Palm Sdn Bhd,1,200501858716,012-3742142,hr@kayanbetongoilpalm.com.my,2013-01-09
+E0025,Jaya Miri Agro Sdn Bhd,1,199501059685,085-594598,hr@jayamiriagro.com.my,2014-01-14
+E0026,Maju Kuching Foods Sdn Bhd,2,199901809083,013-6568720,majukuchingfoods17@gmail.com,2018-02-25
+E0027,Jaya Sri Aman Builders Sdn Bhd,3,200301175528,083-434256,admin@jayasriamanbuilders.com.my,2022-01-18
+E0028,Kenyalang Kapit Timber Industries Sdn Bhd,5,199801627882,012-4700731,hr@kenyalangkapittimberindustries.com.my,2024-01-31
+E0029,Santubong Pesisir Hospitality Sdn Bhd,4,200401742218,086-234510,admin@santubongpesisirhospitality.com.my,2018-08-30
+E0030,Gemilang Miri Mining Sdn Bhd,5,201201003282,085-223963,,2020-04-06
+E0031,Sungai Dalat Resources Sdn Bhd,5,201201495465,084-521432,hr@sungaidalatresources.com.my,2012-05-03
+E0032,Rajang Sibu Wood Products Sdn Bhd,2,200001716019,084-625019,,2013-11-20
+E0033,Nusantara Kuching Enterprise Sdn Bhd,4,201101222576,014-5489862,nusantarakuchingen77@gmail.com,2014-02-24
+E0034,Pesisir Mukah Timber Industries Sdn Bhd,5,200501840899,018-7160736,admin@pesisirmukahtimberindustries.com.my,2021-04-27
+E0035,Harmoni Kuching Services Sdn Bhd,4,200201541725,082-222307,hr@harmonikuchingservices.com.my,2020-04-25
+E0036,Lupar Pesisir Construction Sdn Bhd,3,201901523325,017-6719185,luparpesisirconstr9@gmail.com,2021-05-05
+E0037,Rajang Kuching Services Sdn Bhd,4,201401368140,082-317395,admin@rajangkuchingservices.com.my,2023-06-29
+E0038,Jaya Kuching Builders Sdn Bhd,3,201301967395,082-659211,,2013-12-11
+E0039,Bukit Kuching Wood Products Sdn Bhd,2,201201813134,082-548573,hr@bukitkuchingwoodproducts.com.my,2014-09-17
+E0040,Jaya Sarikei Agriculture Sdn Bhd,1,201601976074,084-539931,hr@jayasarikeiagriculture.com.my,2017-08-21
+E0041,Sungai Mulu Wood Products Sdn Bhd,2,201901088593,086-269241,sungaimuluwoodprod5@gmail.com,2019-02-23
+E0042,Sungai Kuching Industries Sdn Bhd,2,200301361330,082-609441,admin@sungaikuchingindustries.com.my,2017-08-01
+E0043,Baram Dalat Logging Sdn Bhd,5,201101620043,084-403233,baramdalatlogging33@gmail.com,2013-04-19
+E0044,Pesisir Sibu Manufacturing Sdn Bhd,2,200801228804,084-460254,pesisirsibumanufac44@gmail.com,2022-11-24
+E0045,Baram Lundu Aquafarm Sdn Bhd,1,201001516145,082-447058,baramlunduaquafarm4@gmail.com,2020-02-25
+E0046,Maju Bintulu Enterprise Sdn Bhd,4,200401187261,013-7253915,hr@majubintuluenterprise.com.my,2018-10-28
+E0047,Baram Bintulu Logging Sdn Bhd,5,200101802204,086-361812,barambintululoggin95@gmail.com,2014-04-16
+E0048,Tanjung Pesisir Trading Sdn Bhd,4,199901056313,085-492546,hr@tanjungpesisirtrading.com.my,2012-12-29
+E0049,Jaya Sibu Foods Sdn Bhd,2,200501089465,084-500658,admin@jayasibufoods.com.my,2020-10-22
+E0050,Baram Pelita Construction Sdn Bhd,3,200101407910,012-6758007,hr@barampelitaconstruction.com.my,2013-10-07
+E0051,Borneo Bintulu Agro Sdn Bhd,1,201101393363,086-374865,borneobintuluagro90@gmail.com,2015-09-13
+E0052,Sinar Sungai Ventures Sdn Bhd,1,200001326157,082-581152,hr@sinarsungaiventures.com.my,2013-04-12
+E0053,Kenyalang Kapit Resources Sdn Bhd,5,200301492886,084-230547,admin@kenyalangkapitresources.com.my,2018-09-14
+E0054,Bako Sinar Oil Palm Sdn Bhd,1,200501406882,016-8560862,hr@bakosinaroilpalm.com.my,2016-06-20
+E0055,Niah Kuching Trading Sdn Bhd,4,200301835987,082-328358,admin@niahkuchingtrading.com.my,2014-10-12
+E0056,Setia Kuching Builders Sdn Bhd,3,202101334936,082-564830,setiakuchingbuilde28@gmail.com,2023-07-03
+E0057,Bako Kuching Hospitality Sdn Bhd,4,200601920532,082-355971,admin@bakokuchinghospitality.com.my,2014-12-23
+E0058,Nusantara Batang Services Sdn Bhd,4,201001899450,013-8094425,nusantarabatangser58@gmail.com,2016-11-16
+E0059,Tanjung Niah Aquafarm Sdn Bhd,1,200901289682,083-428993,admin@tanjungniahaquafarm.com.my,2024-03-30
+E0060,Maju Sarikei Aquafarm Sdn Bhd,1,201901132164,084-305224,hr@majusarikeiaquafarm.com.my,2023-08-05
+E0061,Nusantara Maju Timber Industries Sdn Bhd,5,201301951821,014-5683726,hr@nusantaramajutimberindustries.com.my,2014-03-17
+E0062,Mulu Bintulu Engineering Sdn Bhd,3,200401445496,017-1946544,hr@mulubintuluengineering.com.my,2020-01-08
+E0063,Harmoni Sarikei Agriculture Sdn Bhd,1,200901462882,019-4788128,hr@harmonisarikeiagriculture.com.my,2023-09-04
+E0064,Mega Lundu Ventures Sdn Bhd,1,201601556015,082-300245,hr@megalunduventures.com.my,2018-06-08
+E0065,Rajang Kuching Industries Sdn Bhd,2,200801024615,082-664913,hr@rajangkuchingindustries.com.my,2019-06-12
+E0066,Harmoni Lundu Ventures Sdn Bhd,1,201401169373,082-671352,hr@harmonilunduventures.com.my,2020-06-02
+E0067,Lupar Limbang Quarry Sdn Bhd,5,200501127404,085-360728,admin@luparlimbangquarry.com.my,2013-12-31
+E0068,Mega Kuching Contractors Sdn Bhd,3,201501403174,082-337575,admin@megakuchingcontractors.com.my,2020-10-27
+E0069,Santubong Miri Engineering Sdn Bhd,3,200301417998,085-594513,hr@santubongmiriengineering.com.my,2022-02-26
+E0070,Pelita Betong Agro Sdn Bhd,1,200901495306,083-262446,admin@pelitabetongagro.com.my,2015-06-03
+E0071,Santubong Baram Logging Sdn Bhd,5,200701344176,084-527758,hr@santubongbaramlogging.com.my,2013-12-13
+E0072,Kenyalang Sarikei Oil Palm Sdn Bhd,1,200601444760,084-643149,hr@kenyalangsarikeioilpalm.com.my,2021-11-12
+E0073,Borneo Miri Contractors Sdn Bhd,3,200701590126,085-551904,borneomiricontract71@gmail.com,2021-10-19
+E0074,Setia Bako Contractors Sdn Bhd,3,201101523205,086-528057,admin@setiabakocontractors.com.my,2023-07-13
+E0075,Hornbill Pesisir Construction Sdn Bhd,3,200601418481,082-308582,admin@hornbillpesisirconstruction.com.my,2020-07-30
+E0076,Baram Kayan Trading Sdn Bhd,4,199901562965,082-449491,hr@baramkayantrading.com.my,2012-03-11
+E0077,Borneo Kuching Wood Products Sdn Bhd,2,200001412393,082-212863,borneokuchingwoodp65@gmail.com,2024-05-27
+E0078,Gemilang Miri Oil Palm Sdn Bhd,1,199901740268,085-568259,admin@gemilangmirioilpalm.com.my,2017-01-22
+E0079,Borneo Sibu Builders Sdn Bhd,3,200401397383,084-620522,borneosibubuilders9@gmail.com,2018-10-27
+E0080,Gemilang Sibu Wood Products Sdn Bhd,2,199501395861,084-208432,hr@gemilangsibuwoodproducts.com.my,2012-09-12
+E0081,Sungai Kenyalang Contractors Sdn Bhd,3,199801523857,086-556495,admin@sungaikenyalangcontractors.com.my,2013-12-20
+E0082,Delta Limbang Quarry Sdn Bhd,5,199501754830,085-418128,hr@deltalimbangquarry.com.my,2021-02-09
+E0083,Gemilang Betong Ventures Sdn Bhd,1,200401698440,083-248753,gemilangbetongvent94@gmail.com,2020-08-20
+E0084,Pelita Bintulu Wood Products Sdn Bhd,2,200401057353,086-237474,pelitabintuluwoodp40@gmail.com,2016-03-03
+E0085,Maju Lupar Engineering Sdn Bhd,3,200501217396,086-600032,hr@majuluparengineering.com.my,2019-04-04
+E0086,Pelita Nusantara Timber Industries Sdn Bhd,5,200301967537,019-9581792,hr@pelitanusantaratimberindustries.com.my,2012-02-12
+E0087,Pelita Kuching Industries Sdn Bhd,2,201101433662,082-542317,pelitakuchingindus78@gmail.com,2018-06-18
+E0088,Rajang Kuching Contractors Sdn Bhd,3,200401252899,082-211289,admin@rajangkuchingcontractors.com.my,2023-02-16
+E0089,Hornbill Sungai Plantation Sdn Bhd,1,200101357223,086-579139,admin@hornbillsungaiplantation.com.my,2012-10-24
+E0090,Gemilang Dalat Oil Palm Sdn Bhd,1,200001429078,084-207362,admin@gemilangdalatoilpalm.com.my,2014-11-14
+E0091,Niah Nusantara Manufacturing Sdn Bhd,2,200001705184,084-693899,hr@niahnusantaramanufacturing.com.my,2019-10-27
+E0092,Tanjung Miri Contractors Sdn Bhd,3,200201424584,085-386939,admin@tanjungmiricontractors.com.my,2014-05-05
+E0093,Tanjung Tatau Plantation Sdn Bhd,1,199601769641,086-329719,hr@tanjungtatauplantation.com.my,2020-05-17
+E0094,Mega Lawas Farm Sdn Bhd,1,199901167593,019-5114114,admin@megalawasfarm.com.my,2012-07-18
+E0095,Borneo Miri Estate Sdn Bhd,1,201701979710,085-581450,borneomiriestate42@gmail.com,2017-02-24
+E0096,Sungai Bintulu Industries Sdn Bhd,2,200601224748,086-312452,hr@sungaibintuluindustries.com.my,2020-05-29
+E0097,Pelita Mukah Logging Sdn Bhd,5,199801673068,084-376636,pelitamukahlogging46@gmail.com,2012-03-09
+E0098,Tanjung Miri Resources Sdn Bhd,5,200601941899,012-4588212,tanjungmiriresourc89@gmail.com,2020-03-27
+E0099,Maju Batang Builders Sdn Bhd,3,201201796395,016-8966644,hr@majubatangbuilders.com.my,2022-12-14
+E0100,Lupar Miri Manufacturing Sdn Bhd,2,200501778910,085-448709,luparmirimanufactu70@gmail.com,2014-09-10
+E0101,Santubong Pesisir Engineering Sdn Bhd,3,201001249231,086-302060,hr@santubongpesisirengineering.com.my,2021-04-22
+E0102,Bako Sarikei Agro Sdn Bhd,1,200301792757,017-2502627,admin@bakosarikeiagro.com.my,2021-06-24
+E0103,Hornbill Kenyalang Manufacturing Sdn Bhd,2,200501909273,082-366212,hornbillkenyalangm17@gmail.com,2013-07-05
+E0104,Hornbill Sibu Contractors Sdn Bhd,3,199801351934,084-311039,hornbillsibucontra54@gmail.com,2018-11-24
+E0105,Lupar Tatau Timber Sdn Bhd,5,201401661999,086-301250,lupartatautimber95@gmail.com,2014-11-24
+E0106,Lupar Bintulu Engineering Sdn Bhd,3,200101152253,086-532148,admin@luparbintuluengineering.com.my,2014-09-14
+E0107,Hornbill Delta Estate Sdn Bhd,1,199701737974,014-3077860,hr@hornbilldeltaestate.com.my,2013-09-29
+E0108,Lupar Tatau Quarry Sdn Bhd,5,199601062188,014-9260745,hr@lupartatauquarry.com.my,2014-01-14
+E0109,Batang Sibu Industries Sdn Bhd,2,201001846326,,hr@batangsibuindustries.com.my,2014-07-01
+E0110,Kayan Sinar Industries Sdn Bhd,2,201201518975,082-585727,admin@kayansinarindustries.com.my,2014-06-27
+E0111,Sinar Miri Enterprise Sdn Bhd,4,200401642285,018-1842788,admin@sinarmirienterprise.com.my,2012-05-31
+E0112,Niah Kuching Contractors Sdn Bhd,3,200101462794,019-4453347,admin@niahkuchingcontractors.com.my,2012-12-02
+E0113,Lupar Mukah Quarry Sdn Bhd,5,199801431615,084-556503,hr@luparmukahquarry.com.my,2017-08-16
+E0114,Lupar Kuching Hospitality Sdn Bhd,4,200701472303,017-4614548,admin@luparkuchinghospitality.com.my,2014-08-06
+E0115,Mulu Mukah Oil Palm Sdn Bhd,1,201301781416,012-3022949,admin@mulumukahoilpalm.com.my,2015-05-25
+E0116,Hornbill Samarahan Industries Sdn Bhd,2,200701527013,082-321124,hornbillsamarahani42@gmail.com,2022-11-01
+E0117,Delta Harmoni Contractors Sdn Bhd,3,199801732206,018-9270267,deltaharmonicontra73@gmail.com,2019-04-29
+E0118,Bako Bintulu Engineering Sdn Bhd,3,200601318365,086-362806,hr@bakobintuluengineering.com.my,2012-12-10
+E0119,Pesisir Kuching Hospitality Sdn Bhd,4,201301929026,082-508789,pesisirkuchinghosp52@gmail.com,2014-10-23
+E0120,Gemilang Kuching Trading Sdn Bhd,4,201601810927,082-683047,gemilangkuchingtra99@gmail.com,2024-05-17
+E0121,Lupar Sibu Manufacturing Sdn Bhd,2,201701210465,018-0082875,admin@luparsibumanufacturing.com.my,2020-07-16
+E0122,Sungai Miri Quarry Sdn Bhd,5,200401050721,085-635061,hr@sungaimiriquarry.com.my,2017-05-13
+E0123,Sinar Kuching Trading Sdn Bhd,4,201401381223,017-9542089,sinarkuchingtradin44@gmail.com,2023-02-07
+E0124,Batang Samarahan Farm Sdn Bhd,1,200501586913,012-5719050,,2012-11-19
+E0125,Harmoni Lupar Plantation Sdn Bhd,1,200101515933,084-206531,harmoniluparplanta98@gmail.com,2021-08-31
+E0126,Hornbill Kuching Construction Sdn Bhd,3,199501749275,082-501802,hornbillkuchingcon95@gmail.com,2012-11-23
+E0127,Pelita Kuching Services Sdn Bhd,4,202001829478,082-620937,hr@pelitakuchingservices.com.my,2024-03-07
+E0128,Borneo Betong Plantation Sdn Bhd,1,201801657189,083-337148,borneobetongplanta34@gmail.com,2019-07-17
+E0129,Jaya Hornbill Contractors Sdn Bhd,3,200101604181,082-230647,,2015-11-19
+E0130,Maju Sibu Construction Sdn Bhd,3,201601833548,084-539516,admin@majusibuconstruction.com.my,2017-11-03
+E0131,Niah Sungai Builders Sdn Bhd,3,199801147504,018-1200562,hr@niahsungaibuilders.com.my,2013-01-31
+E0132,Maju Miri Industries Sdn Bhd,2,200501247664,085-273571,majumiriindustries55@gmail.com,2015-08-15
+E0133,Pelita Samarahan Contractors Sdn Bhd,3,201501874523,082-601284,hr@pelitasamarahancontractors.com.my,2018-01-11
+E0134,Kayan Tatau Quarry Sdn Bhd,5,201001026843,019-1231790,admin@kayantatauquarry.com.my,2012-03-03
+E0135,Kayan Sarikei Ventures Sdn Bhd,1,200101556453,084-340692,kayansarikeiventur4@gmail.com,2013-10-07
+E0136,Rajang Serian Agriculture Sdn Bhd,1,201401550323,082-542738,hr@rajangserianagriculture.com.my,2017-01-03
+E0137,Santubong Sibu Foods Sdn Bhd,2,199901573867,084-695863,admin@santubongsibufoods.com.my,2016-01-22
+E0138,Mega Sibu Builders Sdn Bhd,3,201001540360,084-481232,megasibubuilders6@gmail.com,2018-09-21
+E0139,Pesisir Bukit Builders Sdn Bhd,3,200901137608,085-394096,pesisirbukitbuilde32@gmail.com,2019-12-03
+E0140,Maju Bintulu Foods Sdn Bhd,2,201101181756,086-255103,hr@majubintulufoods.com.my,2022-03-09
+E0141,Hornbill Sibu Wood Products Sdn Bhd,2,202101444584,016-3397192,hr@hornbillsibuwoodproducts.com.my,2022-10-17
+E0142,Sinar Miri Contractors Sdn Bhd,3,200201655658,085-312153,admin@sinarmiricontractors.com.my,2019-10-31
+E0143,Kenyalang Kuching Engineering Sdn Bhd,3,200501822381,,admin@kenyalangkuchingengineering.com.my,2012-04-26
+E0144,Hornbill Bintulu Wood Products Sdn Bhd,2,200701887338,012-4556026,admin@hornbillbintuluwoodproducts.com.my,2015-08-28
+E0145,Mulu Betong Estate Sdn Bhd,1,199501881084,083-307530,hr@mulubetongestate.com.my,2014-04-21
+E0146,Jaya Samarahan Agriculture Sdn Bhd,1,200301143759,082-479376,hr@jayasamarahanagriculture.com.my,2018-01-25
+E0147,Lupar Santubong Agro Sdn Bhd,1,201101954515,014-2766192,admin@luparsantubongagro.com.my,2016-01-26
+E0148,Rajang Kapit Plantation Sdn Bhd,1,199801206090,017-7685246,hr@rajangkapitplantation.com.my,2023-07-06
+E0149,Maju Kuching Industries Sdn Bhd,2,200901843038,082-600498,admin@majukuchingindustries.com.my,2021-02-09
+E0150,Baram Kuching Services Sdn Bhd,4,200801097382,082-569585,baramkuchingservic87@gmail.com,2020-09-29
+E0151,Mulu Kuching Enterprise Sdn Bhd,4,199701744980,018-0610482,hr@mulukuchingenterprise.com.my,2023-09-20
+E0152,Bako Miri Contractors Sdn Bhd,3,200201433709,085-322531,hr@bakomiricontractors.com.my,2021-10-07
+E0153,Baram Setia Construction Sdn Bhd,3,200501333815,084-563106,hr@baramsetiaconstruction.com.my,2012-10-16
+E0154,Pesisir Kuching Trading Sdn Bhd,4,201401022156,082-443473,admin@pesisirkuchingtrading.com.my,2023-01-29
+E0155,Kenyalang Sibu Wood Products Sdn Bhd,2,202001133908,084-685435,admin@kenyalangsibuwoodproducts.com.my,2022-06-30
+E0156,Batang Tanjung Estate Sdn Bhd,1,202001360664,086-262139,admin@batangtanjungestate.com.my,2021-04-27
+E0157,Bako Bintulu Industries Sdn Bhd,2,199801472578,017-5380701,,2020-07-14
+E0158,Jaya Miri Enterprise Sdn Bhd,4,202001052606,085-686793,admin@jayamirienterprise.com.my,2020-09-07
+E0159,Mega Matu Farm Sdn Bhd,1,201201222137,018-8900126,admin@megamatufarm.com.my,2017-08-04
+E0160,Sinar Miri Plantation Sdn Bhd,1,200801037450,085-331433,hr@sinarmiriplantation.com.my,2017-01-21
+E0161,Mega Bintulu Engineering Sdn Bhd,3,200501094849,086-406442,hr@megabintuluengineering.com.my,2013-02-23
+E0162,Mulu Kuching Trading Sdn Bhd,4,201201448061,082-245448,admin@mulukuchingtrading.com.my,2021-01-07
+E0163,Delta Kuching Contractors Sdn Bhd,3,199801645629,082-663050,hr@deltakuchingcontractors.com.my,2020-09-26
+E0164,Sinar Nusantara Contractors Sdn Bhd,3,200501222622,086-448186,hr@sinarnusantaracontractors.com.my,2022-01-15
+E0165,Bukit Bako Agro Sdn Bhd,1,201001244988,013-2979249,admin@bukitbakoagro.com.my,2017-08-15
+E0166,Pelita Santubong Plantation Sdn Bhd,1,200301445356,019-4704614,pelitasantubongpla47@gmail.com,2022-06-12
+E0167,Sinar Saratok Oil Palm Sdn Bhd,1,201401926137,013-6806959,admin@sinarsaratokoilpalm.com.my,2024-03-04
+E0168,Pesisir Jaya Estate Sdn Bhd,1,200901863727,017-6078789,admin@pesisirjayaestate.com.my,2022-10-23
+E0169,Jaya Sibu Hospitality Sdn Bhd,4,202201767025,013-3758596,hr@jayasibuhospitality.com.my,2022-04-20
+E0170,Kayan Setia Construction Sdn Bhd,3,201701511546,082-692778,hr@kayansetiaconstruction.com.my,2020-07-25
+E0171,Batang Bintulu Estate Sdn Bhd,1,200701489580,086-493102,admin@batangbintuluestate.com.my,2017-05-23
+E0172,Setia Limbang Oil Palm Sdn Bhd,1,200601229577,085-580531,hr@setialimbangoilpalm.com.my,2017-10-28
+E0173,Setia Miri Plantation Sdn Bhd,1,201601400164,,hr@setiamiriplantation.com.my,2017-03-18
+E0174,Harmoni Sibu Manufacturing Sdn Bhd,2,200301306899,084-250661,hr@harmonisibumanufacturing.com.my,2015-06-15
+E0175,Tanjung Santubong Manufacturing Sdn Bhd,2,200301038145,013-4632397,tanjungsantubongma63@gmail.com,2015-03-22
+E0176,Mega Sibu Contractors Sdn Bhd,3,200501015770,084-306305,admin@megasibucontractors.com.my,2014-04-18
+E0177,Bako Mukah Agro Sdn Bhd,1,200401940576,016-6648952,bakomukahagro64@gmail.com,2018-04-02
+E0178,Baram Delta Construction Sdn Bhd,3,200201705697,085-271159,admin@baramdeltaconstruction.com.my,2017-08-12
+E0179,Sinar Mulu Construction Sdn Bhd,3,199801794272,085-268502,hr@sinarmuluconstruction.com.my,2015-12-26
+E0180,Bukit Gemilang Farm Sdn Bhd,1,202201611215,083-344484,admin@bukitgemilangfarm.com.my,2022-01-07
+E0181,Setia Sibu Industries Sdn Bhd,2,200901204138,084-311029,setiasibuindustrie54@gmail.com,2014-03-12
+E0182,Santubong Pesisir Manufacturing Sdn Bhd,2,201701832066,082-219287,admin@santubongpesisirmanufacturing.com.my,2018-10-02
+E0183,Batang Belaga Mining Sdn Bhd,5,200801540037,086-363488,batangbelagamining84@gmail.com,2015-11-01
+E0184,Nusantara Mukah Resources Sdn Bhd,5,199701481634,084-458743,nusantaramukahreso68@gmail.com,2019-12-16
+E0185,Harmoni Bintulu Agro Sdn Bhd,1,199701773187,086-304687,hr@harmonibintuluagro.com.my,2019-06-05
+E0186,Rajang Betong Oil Palm Sdn Bhd,1,201101883650,083-284511,rajangbetongoilpal3@gmail.com,2014-06-01
+E0187,Rajang Bako Resources Sdn Bhd,5,201301858485,086-391653,admin@rajangbakoresources.com.my,2014-04-01
+E0188,Sungai Miri Timber Industries Sdn Bhd,5,201101827493,085-314610,admin@sungaimiritimberindustries.com.my,2015-04-16
+E0189,Niah Batang Wood Products Sdn Bhd,2,200801152647,084-534732,admin@niahbatangwoodproducts.com.my,2016-05-11
+E0190,Gemilang Sungai Estate Sdn Bhd,1,200901001988,018-4070359,gemilangsungaiesta63@gmail.com,2013-11-19
+E0191,Bako Sinar Plantation Sdn Bhd,1,200801308218,084-653004,hr@bakosinarplantation.com.my,2023-01-18
+E0192,Rajang Miri Builders Sdn Bhd,3,201001590359,085-501874,admin@rajangmiribuilders.com.my,2023-02-22
+E0193,Niah Pelita Estate Sdn Bhd,1,199601056719,085-216823,admin@niahpelitaestate.com.my,2018-10-21
+E0194,Santubong Betong Plantation Sdn Bhd,1,199501856278,083-590484,santubongbetongpla61@gmail.com,2013-10-06
+E0195,Santubong Sarikei Oil Palm Sdn Bhd,1,201001851698,013-5996100,santubongsarikeioi78@gmail.com,2017-09-14
+E0196,Mega Kapit Estate Sdn Bhd,1,199501664598,084-628774,hr@megakapitestate.com.my,2013-01-22
+E0197,Setia Pelita Builders Sdn Bhd,3,200301523805,082-693116,hr@setiapelitabuilders.com.my,2018-04-27
+E0198,Nusantara Pelita Plantation Sdn Bhd,1,201801020421,084-506107,hr@nusantarapelitaplantation.com.my,2023-08-02
+E0199,Borneo Lupar Builders Sdn Bhd,3,201501380879,082-541407,hr@borneoluparbuilders.com.my,2017-07-03
+E0200,Nusantara Saratok Plantation Sdn Bhd,1,201601406157,012-4163931,nusantarasaratokpl62@gmail.com,2018-09-27
+E0201,Pesisir Bintulu Engineering Sdn Bhd,3,199501885361,086-371197,hr@pesisirbintuluengineering.com.my,2014-08-11
+E0202,Lupar Miri Timber Industries Sdn Bhd,5,199901423239,085-226380,hr@luparmiritimberindustries.com.my,2023-03-29
+E0203,Rajang Bintulu Foods Sdn Bhd,2,199701216285,086-433261,hr@rajangbintulufoods.com.my,2015-03-07
+E0204,Kayan Sri Aman Ventures Sdn Bhd,1,202001481919,018-4762728,hr@kayansriamanventures.com.my,2020-11-17
+E0205,Kayan Bintulu Quarry Sdn Bhd,5,199601482339,086-593340,hr@kayanbintuluquarry.com.my,2018-05-10
+E0206,Baram Bintulu Builders Sdn Bhd,3,200501575240,018-4918609,admin@barambintulubuilders.com.my,2015-11-15
+E0207,Bukit Kuching Industries Sdn Bhd,2,202201178214,013-3558007,bukitkuchingindust84@gmail.com,2022-03-31
+E0208,Jaya Lundu Farm Sdn Bhd,1,200901075197,017-3124038,hr@jayalundufarm.com.my,2015-06-02
+E0209,Setia Miri Builders Sdn Bhd,3,201801552469,016-9418000,admin@setiamiribuilders.com.my,2019-03-10
+E0210,Harmoni Sarikei Oil Palm Sdn Bhd,1,200201497165,017-1052549,admin@harmonisarikeioilpalm.com.my,2014-08-06
+E0211,Bako Sarikei Oil Palm Sdn Bhd,1,200801240390,084-552515,hr@bakosarikeioilpalm.com.my,2024-06-28
+E0212,Lupar Bintulu Manufacturing Sdn Bhd,2,199501967104,013-9668526,hr@luparbintulumanufacturing.com.my,2017-09-29
+E0213,Kayan Bintulu Logging Sdn Bhd,5,200801469163,086-679367,kayanbintululoggin4@gmail.com,2013-08-17
+E0214,Bukit Miri Contractors Sdn Bhd,3,201101668192,085-507122,hr@bukitmiricontractors.com.my,2016-08-05
+E0215,Hornbill Kuching Builders Sdn Bhd,3,200901681059,082-629789,hornbillkuchingbui87@gmail.com,2019-09-26
+E0216,Lupar Bintulu Contractors Sdn Bhd,3,200801233236,013-7345253,hr@luparbintulucontractors.com.my,2024-07-05
+E0217,Delta Kuching Construction Sdn Bhd,3,201401647591,082-214654,hr@deltakuchingconstruction.com.my,2018-08-02
+E0218,Hornbill Miri Timber Industries Sdn Bhd,5,199701859600,085-269930,,2021-12-23
+E0219,Tanjung Miri Builders Sdn Bhd,3,201401095919,012-6320930,tanjungmiribuilder83@gmail.com,2017-07-19
+E0220,Maju Kuching Engineering Sdn Bhd,3,201801294582,082-254008,majukuchingenginee32@gmail.com,2023-02-28
+E0221,Borneo Bintulu Wood Products Sdn Bhd,2,200401330029,086-665704,admin@borneobintuluwoodproducts.com.my,2013-10-12
+E0222,Harmoni Sibu Foods Sdn Bhd,2,201601370391,018-0426780,admin@harmonisibufoods.com.my,2018-05-01
+E0223,Pelita Miri Estate Sdn Bhd,1,202001470941,085-301384,pelitamiriestate38@gmail.com,2022-07-26
+E0224,Batang Saratok Estate Sdn Bhd,1,199901289004,013-9373241,batangsaratokestat99@gmail.com,2021-05-18
+E0225,Santubong Sibu Wood Products Sdn Bhd,2,200301195282,084-202024,admin@santubongsibuwoodproducts.com.my,2016-11-26
+E0226,Jaya Sibu Agro Sdn Bhd,1,200701587487,084-469028,jayasibuagro67@gmail.com,2015-02-08
+E0227,Lupar Bintulu Services Sdn Bhd,4,199701491843,016-9218312,admin@luparbintuluservices.com.my,2019-11-11
+E0228,Jaya Bintulu Contractors Sdn Bhd,3,200501256328,086-536215,hr@jayabintulucontractors.com.my,2016-04-27
+E0229,Mulu Bintulu Wood Products Sdn Bhd,2,200201616391,014-4989942,mulubintuluwoodpro60@gmail.com,2014-07-26
+E0230,Pesisir Bintulu Hospitality Sdn Bhd,4,200801641122,086-510098,pesisirbintuluhosp31@gmail.com,2013-06-25
+E0231,Gemilang Sarikei Plantation Sdn Bhd,1,200001582104,016-5873569,gemilangsarikeipla72@gmail.com,2020-05-11
+E0232,Pesisir Bintulu Trading Sdn Bhd,4,200401656319,013-2051193,hr@pesisirbintulutrading.com.my,2018-04-08
+E0233,Mulu Bintulu Manufacturing Sdn Bhd,2,200701714368,086-614699,admin@mulubintulumanufacturing.com.my,2023-08-18
+E0234,Batang Sibu Builders Sdn Bhd,3,199601832962,084-464173,hr@batangsibubuilders.com.my,2019-11-11
+E0235,Bukit Rajang Contractors Sdn Bhd,3,199701432988,086-329809,bukitrajangcontrac24@gmail.com,2014-09-14
+E0236,Sinar Kenyalang Engineering Sdn Bhd,3,200301774875,084-396318,hr@sinarkenyalangengineering.com.my,2020-03-20
+E0237,Niah Maju Industries Sdn Bhd,2,199801385992,086-457727,hr@niahmajuindustries.com.my,2018-05-21
+E0238,Hornbill Serian Aquafarm Sdn Bhd,1,202301903033,082-417428,hornbillserianaqua23@gmail.com,2024-03-04
+E0239,Santubong Bintulu Estate Sdn Bhd,1,200501275665,086-239200,hr@santubongbintuluestate.com.my,2020-01-30
+E0240,Pesisir Sinar Manufacturing Sdn Bhd,2,201901532287,082-362678,admin@pesisirsinarmanufacturing.com.my,2023-04-05
+E0241,Hornbill Miri Contractors Sdn Bhd,3,200001157679,085-471803,hornbillmiricontra45@gmail.com,2014-02-12
+E0242,Delta Kuching Enterprise Sdn Bhd,4,199701122859,082-624071,hr@deltakuchingenterprise.com.my,2022-07-18
+E0243,Bukit Betong Aquafarm Sdn Bhd,1,200901661700,083-444455,bukitbetongaquafar56@gmail.com,2021-06-30
+E0244,Tanjung Miri Oil Palm Sdn Bhd,1,199801034741,,admin@tanjungmirioilpalm.com.my,2017-12-24
+E0245,Rajang Sarikei Estate Sdn Bhd,1,199701149773,084-388808,rajangsarikeiestat93@gmail.com,2016-06-26
+E0246,Niah Sibu Estate Sdn Bhd,1,201701341466,012-2767498,admin@niahsibuestate.com.my,2024-06-20
+E0247,Jaya Betong Plantation Sdn Bhd,1,201801353182,083-470138,admin@jayabetongplantation.com.my,2020-02-08
+E0248,Santubong Pelita Timber Sdn Bhd,5,200401435660,086-582314,admin@santubongpelitatimber.com.my,2017-09-20
+E0249,Hornbill Sri Aman Builders Sdn Bhd,3,201101057944,083-455852,hornbillsriamanbui70@gmail.com,2018-09-13
+E0250,Santubong Sibu Industries Sdn Bhd,2,200901327599,017-0556475,admin@santubongsibuindustries.com.my,2019-02-13
+E0251,Sinar Kanowit Wood Products Sdn Bhd,2,199901781881,019-2948512,admin@sinarkanowitwoodproducts.com.my,2016-10-25
+E0252,Setia Miri Manufacturing Sdn Bhd,2,201001039243,085-407631,hr@setiamirimanufacturing.com.my,2019-02-22
+E0253,Jaya Bintulu Plantation Sdn Bhd,1,201301353221,086-286080,admin@jayabintuluplantation.com.my,2023-02-10
+E0254,Setia Samarahan Builders Sdn Bhd,3,200201484242,082-375614,hr@setiasamarahanbuilders.com.my,2016-08-12
+E0255,Bukit Miri Plantation Sdn Bhd,1,202201418911,085-249530,admin@bukitmiriplantation.com.my,2024-02-25
+E0256,Borneo Bintulu Quarry Sdn Bhd,5,199701833727,086-666105,hr@borneobintuluquarry.com.my,2021-03-26
+E0257,Bukit Miri Oil Palm Sdn Bhd,1,200701484476,012-2955024,admin@bukitmirioilpalm.com.my,2015-10-03
+E0258,Santubong Kuching Industries Sdn Bhd,2,200201661176,017-4927041,admin@santubongkuchingindustries.com.my,2021-06-16
+E0259,Bako Kuching Trading Sdn Bhd,4,200901154579,012-6166705,bakokuchingtrading42@gmail.com,2021-06-20
+E0260,Mega Sungai Builders Sdn Bhd,3,202101597441,014-0913808,megasungaibuilders26@gmail.com,2023-02-28
+E0261,Rajang Lupar Wood Products Sdn Bhd,2,201201351615,018-1968472,admin@rajangluparwoodproducts.com.my,2022-12-27
+E0262,Sungai Saratok Plantation Sdn Bhd,1,199701093311,083-493607,hr@sungaisaratokplantation.com.my,2024-02-15
+E0263,Gemilang Lupar Agro Sdn Bhd,1,200201186127,017-2452955,gemilangluparagro25@gmail.com,2022-11-11
+E0264,Harmoni Hornbill Trading Sdn Bhd,4,200801575575,086-411999,harmonihornbilltra93@gmail.com,2019-01-24
+E0265,Nusantara Tanjung Builders Sdn Bhd,3,200801754420,084-339517,hr@nusantaratanjungbuilders.com.my,2012-05-07
+E0266,Mega Bukit Aquafarm Sdn Bhd,1,201301386077,014-5064309,megabukitaquafarm11@gmail.com,2020-05-18
+E0267,Hornbill Delta Hospitality Sdn Bhd,4,200801573147,,hr@hornbilldeltahospitality.com.my,2024-06-15
+E0268,Pelita Kuching Engineering Sdn Bhd,3,200501528405,082-282837,pelitakuchingengin35@gmail.com,2017-02-21
+E0269,Hornbill Sibu Manufacturing Sdn Bhd,2,202401804007,084-370136,hr@hornbillsibumanufacturing.com.my,2024-05-17
+E0270,Batang Sinar Builders Sdn Bhd,3,201201611126,083-306256,admin@batangsinarbuilders.com.my,2013-10-20
+E0271,Baram Kuching Enterprise Sdn Bhd,4,201701705773,082-352585,baramkuchingenterp10@gmail.com,2017-10-02
+E0272,Pelita Miri Construction Sdn Bhd,3,200701034355,085-636041,admin@pelitamiriconstruction.com.my,2022-12-04
+E0273,Gemilang Miri Estate Sdn Bhd,1,199501786870,085-416347,gemilangmiriestate55@gmail.com,2021-08-31
+E0274,Kayan Miri Manufacturing Sdn Bhd,2,201001804060,085-477744,kayanmirimanufactu32@gmail.com,2020-01-08
+E0275,Borneo Kuching Manufacturing Sdn Bhd,2,199801618573,082-435810,hr@borneokuchingmanufacturing.com.my,2013-09-19
+E0276,Rajang Sibu Contractors Sdn Bhd,3,200101243768,012-6082905,hr@rajangsibucontractors.com.my,2013-10-01
+E0277,Borneo Lawas Aquafarm Sdn Bhd,1,202201087504,017-0700394,borneolawasaquafar8@gmail.com,2022-12-25
+E0278,Harmoni Kuching Engineering Sdn Bhd,3,201201333777,082-368588,admin@harmonikuchingengineering.com.my,2019-03-21
+E0279,Mega Sibu Manufacturing Sdn Bhd,2,201801530801,084-404373,megasibumanufactur15@gmail.com,2019-10-14
+E0280,Setia Pesisir Builders Sdn Bhd,3,199701257373,086-688887,admin@setiapesisirbuilders.com.my,2017-07-24
+E0281,Jaya Kuching Foods Sdn Bhd,2,199501625802,082-201699,admin@jayakuchingfoods.com.my,2013-04-25
+E0282,Batang Kuching Engineering Sdn Bhd,3,200101182941,082-418817,batangkuchingengin20@gmail.com,2019-03-23
+E0283,Setia Bintulu Contractors Sdn Bhd,3,200901149693,017-1951496,setiabintulucontra65@gmail.com,2017-12-23
+E0284,Setia Miri Construction Sdn Bhd,3,199701311680,014-4017280,hr@setiamiriconstruction.com.my,2020-12-11
+E0285,Jaya Harmoni Hospitality Sdn Bhd,4,200901476457,082-392628,jayaharmonihospita80@gmail.com,2013-05-29
+E0286,Rajang Miri Estate Sdn Bhd,1,200401805311,012-1026987,admin@rajangmiriestate.com.my,2013-07-27
+E0287,Mega Saratok Estate Sdn Bhd,1,201301619806,013-2521890,admin@megasaratokestate.com.my,2016-06-02
+E0288,Harmoni Betong Agro Sdn Bhd,1,201201982349,012-9814120,hr@harmonibetongagro.com.my,2022-06-03
+E0289,Sungai Sibu Foods Sdn Bhd,2,200601780100,084-226372,hr@sungaisibufoods.com.my,2022-06-25
+E0290,Mulu Miri Agro Sdn Bhd,1,200401645727,014-5316112,admin@mulumiriagro.com.my,2016-03-02
+E0291,Kenyalang Sungai Agro Sdn Bhd,1,201901875901,084-376604,hr@kenyalangsungaiagro.com.my,2021-07-30
+E0292,Pesisir Kuching Services Sdn Bhd,4,201501649893,082-508175,admin@pesisirkuchingservices.com.my,2016-11-10
+E0293,Pelita Kuching Hospitality Sdn Bhd,4,200501490285,013-7811805,hr@pelitakuchinghospitality.com.my,2021-09-13
+E0294,Sungai Serian Aquafarm Sdn Bhd,1,201601174323,019-6084942,hr@sungaiserianaquafarm.com.my,2017-01-26
+E0295,Sinar Delta Agro Sdn Bhd,1,200701247052,084-563690,hr@sinardeltaagro.com.my,2014-12-14
+E0296,Santubong Bintulu Logging Sdn Bhd,5,199701144156,017-6123475,admin@santubongbintululogging.com.my,2018-11-11
+E0297,Mulu Kayan Engineering Sdn Bhd,3,201501980052,085-535238,mulukayanengineeri79@gmail.com,2021-08-15
+E0298,Jaya Samarahan Farm Sdn Bhd,1,200801119217,082-234919,hr@jayasamarahanfarm.com.my,2023-07-11
+E0299,Jaya Bintulu Manufacturing Sdn Bhd,2,200601310463,086-235540,admin@jayabintulumanufacturing.com.my,2016-10-15
+E0300,Lupar Mukah Mining Sdn Bhd,5,201401355991,084-289427,luparmukahmining60@gmail.com,2015-07-20
+E0301,Mulu Sibu Hospitality Sdn Bhd,4,201101541819,012-4269071,mulusibuhospitalit24@gmail.com,2012-01-10
+E0302,Sungai Lupar Foods Sdn Bhd,2,200601942162,016-3380289,hr@sungailuparfoods.com.my,2022-03-21
+E0303,Kayan Kuching Contractors Sdn Bhd,3,199601500113,082-618524,admin@kayankuchingcontractors.com.my,2014-04-20
+E0304,Sinar Batang Foods Sdn Bhd,2,199801845919,084-600197,admin@sinarbatangfoods.com.my,2015-03-07
+E0305,Baram Kuching Industries Sdn Bhd,2,202201192115,012-1211513,admin@baramkuchingindustries.com.my,2023-06-24
+E0306,Nusantara Miri Services Sdn Bhd,4,201801198656,085-290020,hr@nusantaramiriservices.com.my,2022-12-16
+E0307,Pelita Miri Contractors Sdn Bhd,3,200301665635,012-7079972,hr@pelitamiricontractors.com.my,2013-01-27
+E0308,Rajang Bintulu Builders Sdn Bhd,3,200901630487,012-9819987,rajangbintulubuild94@gmail.com,2015-01-26
+E0309,Mega Samarahan Manufacturing Sdn Bhd,2,201001737512,018-0838599,,2017-10-10
+E0310,Borneo Bako Aquafarm Sdn Bhd,1,200801303371,083-482406,hr@borneobakoaquafarm.com.my,2024-06-09
+E0311,Niah Bako Trading Sdn Bhd,4,199501463606,082-337563,admin@niahbakotrading.com.my,2016-05-11
+E0312,Rajang Sibu Trading Sdn Bhd,4,201601460386,084-370028,rajangsibutrading51@gmail.com,2021-11-23
+E0313,Lupar Sibu Agro Sdn Bhd,1,201801094299,014-4958662,luparsibuagro66@gmail.com,2021-08-29
+E0314,Gemilang Tatau Agro Sdn Bhd,1,200201701151,017-3934298,admin@gemilangtatauagro.com.my,2015-09-25
+E0315,Kenyalang Miri Builders Sdn Bhd,3,200501803839,085-486022,kenyalangmiribuild36@gmail.com,2012-11-21
+E0316,Kenyalang Miri Enterprise Sdn Bhd,4,200401391698,019-1278869,admin@kenyalangmirienterprise.com.my,2022-09-01
+E0317,Maju Tatau Agro Sdn Bhd,1,200901141193,,admin@majutatauagro.com.my,2014-08-07
+E0318,Pesisir Harmoni Enterprise Sdn Bhd,4,201201384376,082-315204,admin@pesisirharmonienterprise.com.my,2012-05-07
+E0319,Pesisir Kayan Services Sdn Bhd,4,200401032090,018-3041808,hr@pesisirkayanservices.com.my,2016-10-05
+E0320,Delta Sarikei Estate Sdn Bhd,1,200701593000,084-674440,admin@deltasarikeiestate.com.my,2017-03-31
+E0321,Mulu Santubong Wood Products Sdn Bhd,2,200401062437,018-8576547,admin@mulusantubongwoodproducts.com.my,2019-03-15
+E0322,Niah Kuching Enterprise Sdn Bhd,4,200201613613,082-486184,niahkuchingenterpr8@gmail.com,2017-08-28
+E0323,Kayan Sungai Ventures Sdn Bhd,1,199601438692,083-326573,admin@kayansungaiventures.com.my,2013-10-28
+E0324,Lupar Sungai Builders Sdn Bhd,3,200401429033,082-278111,hr@luparsungaibuilders.com.my,2015-12-08
+E0325,Tanjung Kuching Hospitality Sdn Bhd,4,200101119227,017-6769934,tanjungkuchinghosp62@gmail.com,2019-09-25
+E0326,Gemilang Tatau Estate Sdn Bhd,1,201801524642,018-7943210,,2023-11-01
+E0327,Niah Bintulu Industries Sdn Bhd,2,200601754677,086-210640,admin@niahbintuluindustries.com.my,2019-02-13
+E0328,Sungai Kuching Trading Sdn Bhd,4,201201514871,082-444732,admin@sungaikuchingtrading.com.my,2018-05-27
+E0329,Mulu Mukah Mining Sdn Bhd,5,201601217272,084-336237,hr@mulumukahmining.com.my,2018-07-17
+E0330,Nusantara Lawas Agriculture Sdn Bhd,1,200501015663,085-225083,nusantaralawasagri83@gmail.com,2019-03-04
+E0331,Mulu Kuching Services Sdn Bhd,4,201001722620,082-541944,mulukuchingservice74@gmail.com,2021-11-22
+E0332,Baram Sibu Construction Sdn Bhd,3,201001892093,084-594986,admin@baramsibuconstruction.com.my,2017-05-18
+E0333,Tanjung Bintulu Industries Sdn Bhd,2,199801841114,086-359000,hr@tanjungbintuluindustries.com.my,2019-02-24
+E0334,Bukit Niah Foods Sdn Bhd,2,201001427049,082-640386,admin@bukitniahfoods.com.my,2022-01-19
+E0335,Mulu Miri Oil Palm Sdn Bhd,1,200001073287,085-645050,admin@mulumirioilpalm.com.my,2012-05-29
+E0336,Lupar Kanowit Wood Products Sdn Bhd,2,200701163626,084-431408,luparkanowitwoodpr30@gmail.com,2020-05-10
+E0337,Pelita Bintulu Mining Sdn Bhd,5,201901822640,086-341681,admin@pelitabintulumining.com.my,2021-07-03
+E0338,Borneo Santubong Oil Palm Sdn Bhd,1,201401291065,084-352156,admin@borneosantubongoilpalm.com.my,2016-05-03
+E0339,Baram Maju Estate Sdn Bhd,1,199901374825,019-7551605,hr@barammajuestate.com.my,2023-01-16
+E0340,Lupar Delta Foods Sdn Bhd,2,201101448998,082-305429,hr@lupardeltafoods.com.my,2016-03-30
+E0341,Sungai Dalat Timber Industries Sdn Bhd,5,200401498397,084-512016,sungaidalattimberi32@gmail.com,2019-08-13
+E0342,Batang Miri Builders Sdn Bhd,3,200401272612,019-4310813,batangmiribuilders9@gmail.com,2018-01-08
+E0343,Delta Kayan Plantation Sdn Bhd,1,199501462271,086-339084,deltakayanplantati58@gmail.com,2021-10-07
+E0344,Rajang Sibu Manufacturing Sdn Bhd,2,199601601695,084-404396,admin@rajangsibumanufacturing.com.my,2016-09-14
+E0345,Sungai Sarikei Farm Sdn Bhd,1,200201782555,084-501721,hr@sungaisarikeifarm.com.my,2013-02-23
+E0346,Pesisir Bintulu Oil Palm Sdn Bhd,1,201201986557,086-580015,admin@pesisirbintuluoilpalm.com.my,2022-06-05
+E0347,Mulu Kuching Engineering Sdn Bhd,3,199801067411,,admin@mulukuchingengineering.com.my,2012-03-29
+E0348,Lupar Jaya Hospitality Sdn Bhd,4,200401364679,082-548481,hr@luparjayahospitality.com.my,2018-05-28
+E0349,Delta Bintulu Builders Sdn Bhd,3,199601141135,086-656703,admin@deltabintulubuilders.com.my,2021-04-22
+E0350,Setia Batang Agro Sdn Bhd,1,201101333673,084-205856,admin@setiabatangagro.com.my,2019-11-12
+E0351,Kayan Kuching Hospitality Sdn Bhd,4,200001707630,082-429016,hr@kayankuchinghospitality.com.my,2017-02-08
+E0352,Sungai Jaya Agriculture Sdn Bhd,1,200601358159,084-570608,admin@sungaijayaagriculture.com.my,2016-06-05
+E0353,Nusantara Bintulu Oil Palm Sdn Bhd,1,200101356266,086-664260,admin@nusantarabintuluoilpalm.com.my,2021-08-02
+E0354,Kenyalang Lundu Farm Sdn Bhd,1,200401411045,017-2984959,admin@kenyalanglundufarm.com.my,2020-05-24
+E0355,Gemilang Kuching Industries Sdn Bhd,2,200301487259,082-206094,gemilangkuchingind52@gmail.com,2013-02-19
+E0356,Gemilang Bintulu Oil Palm Sdn Bhd,1,200101776832,086-361644,admin@gemilangbintuluoilpalm.com.my,2021-01-18
+E0357,Bukit Miri Estate Sdn Bhd,1,202101734360,085-245621,admin@bukitmiriestate.com.my,2022-02-01
+E0358,Tanjung Bintulu Agro Sdn Bhd,1,201401257269,012-6589888,hr@tanjungbintuluagro.com.my,2024-06-20
+E0359,Delta Belaga Quarry Sdn Bhd,5,201301195402,086-205628,deltabelagaquarry84@gmail.com,2014-06-09
+E0360,Bukit Batang Plantation Sdn Bhd,1,200501671287,017-0954320,admin@bukitbatangplantation.com.my,2013-05-29
+E0361,Sungai Tanjung Timber Sdn Bhd,5,200301075529,012-9350881,admin@sungaitanjungtimber.com.my,2020-08-27
+E0362,Nusantara Jaya Hospitality Sdn Bhd,4,200501426830,082-436423,nusantarajayahospi36@gmail.com,2017-04-19
+E0363,Santubong Sibu Plantation Sdn Bhd,1,200301441786,084-451320,hr@santubongsibuplantation.com.my,2017-08-31
+E0364,Nusantara Sibu Industries Sdn Bhd,2,200401104059,084-607232,admin@nusantarasibuindustries.com.my,2014-01-23
+E0365,Mega Serian Ventures Sdn Bhd,1,199601198620,082-503552,megaserianventures86@gmail.com,2020-02-24
+E0366,Lupar Tanjung Oil Palm Sdn Bhd,1,201601326357,085-653463,lupartanjungoilpal5@gmail.com,2020-12-14
+E0367,Niah Gemilang Construction Sdn Bhd,3,201901347090,014-5502411,hr@niahgemilangconstruction.com.my,2021-07-18
+E0368,Maju Samarahan Ventures Sdn Bhd,1,200101093735,016-7268144,hr@majusamarahanventures.com.my,2017-10-19
+E0369,Santubong Setia Contractors Sdn Bhd,3,199701791632,017-8847101,hr@santubongsetiacontractors.com.my,2016-04-12
+E0370,Rajang Batang Plantation Sdn Bhd,1,200901162631,086-668567,admin@rajangbatangplantation.com.my,2012-04-04
+E0371,Sinar Samarahan Industries Sdn Bhd,2,199701745659,082-351620,sinarsamarahanindu35@gmail.com,2013-02-24
+E0372,Kayan Baram Foods Sdn Bhd,2,200601730296,084-571653,kayanbaramfoods2@gmail.com,2015-02-16
+E0373,Mulu Samarahan Construction Sdn Bhd,3,200501758140,082-667494,,2019-12-14
+E0374,Santubong Sibu Enterprise Sdn Bhd,4,201201292453,084-341785,santubongsibuenter52@gmail.com,2015-02-22
+E0375,Sinar Kuching Construction Sdn Bhd,3,201401236724,082-242943,admin@sinarkuchingconstruction.com.my,2018-10-16
+E0376,Delta Samarahan Foods Sdn Bhd,2,201101935116,082-223555,deltasamarahanfood33@gmail.com,2015-03-23
+E0377,Borneo Kapit Logging Sdn Bhd,5,200701012343,084-320105,hr@borneokapitlogging.com.my,2015-02-28
+E0378,Mulu Bintulu Estate Sdn Bhd,1,200901748972,013-8954787,mulubintuluestate47@gmail.com,2021-04-01
+E0379,Kayan Sibu Estate Sdn Bhd,1,200201093696,084-380212,hr@kayansibuestate.com.my,2015-06-19
+E0380,Lupar Kuching Manufacturing Sdn Bhd,2,201401388812,016-9217289,luparkuchingmanufa28@gmail.com,2024-01-26
+E0381,Kayan Serian Agriculture Sdn Bhd,1,200901215747,082-694905,hr@kayanserianagriculture.com.my,2012-11-29
+E0382,Kenyalang Miri Logging Sdn Bhd,5,201601363147,085-440440,kenyalangmiriloggi7@gmail.com,2016-02-27
+E0383,Niah Miri Timber Sdn Bhd,5,201401115688,085-212940,admin@niahmiritimber.com.my,2023-07-19
+E0384,Gemilang Mukah Mining Sdn Bhd,5,200301381399,014-5201685,admin@gemilangmukahmining.com.my,2012-09-25
+E0385,Baram Kuching Construction Sdn Bhd,3,202001893987,012-6274040,baramkuchingconstr75@gmail.com,2024-01-07
+E0386,Santubong Kanowit Foods Sdn Bhd,2,199601636586,084-304089,admin@santubongkanowitfoods.com.my,2020-07-16
+E0387,Batang Mukah Estate Sdn Bhd,1,201201421379,018-6436812,hr@batangmukahestate.com.my,2024-03-20
+E0388,Bako Kuching Builders Sdn Bhd,3,200401600115,082-551820,bakokuchingbuilder46@gmail.com,2021-01-06
+E0389,Pesisir Miri Enterprise Sdn Bhd,4,200101937506,085-359934,pesisirmirienterpr83@gmail.com,2020-01-02
+E0390,Mulu Kuching Contractors Sdn Bhd,3,199701813783,082-416731,mulukuchingcontrac92@gmail.com,2020-06-16
+E0391,Jaya Miri Services Sdn Bhd,4,200001084476,085-224391,hr@jayamiriservices.com.my,2020-02-29
+E0392,Pesisir Miri Quarry Sdn Bhd,5,202301890691,085-568280,hr@pesisirmiriquarry.com.my,2023-09-22
+E0393,Niah Kuching Hospitality Sdn Bhd,4,200201219198,082-308606,niahkuchinghospita49@gmail.com,2023-02-21
+E0394,Pelita Miri Services Sdn Bhd,4,200001061160,014-5998017,admin@pelitamiriservices.com.my,2014-10-31
+E0395,Kayan Miri Construction Sdn Bhd,3,201301433465,085-687355,admin@kayanmiriconstruction.com.my,2023-09-13
+E0396,Kenyalang Gemilang Oil Palm Sdn Bhd,1,200101731544,086-453179,,2020-08-20
+E0397,Maju Sibu Wood Products Sdn Bhd,2,200301831138,084-295747,majusibuwoodproduc25@gmail.com,2012-05-14
+E0398,Niah Rajang Hospitality Sdn Bhd,4,200001860109,084-657442,niahrajanghospital97@gmail.com,2017-10-29
+E0399,Santubong Sri Aman Builders Sdn Bhd,3,200601626848,083-313389,hr@santubongsriamanbuilders.com.my,2012-10-22
+E0400,Kenyalang Matu Farm Sdn Bhd,1,200601488388,013-5786217,hr@kenyalangmatufarm.com.my,2022-05-05
+E0401,Nusantara Betong Plantation Sdn Bhd,1,199701179558,083-527522,admin@nusantarabetongplantation.com.my,2020-12-30
+E0402,Bako Kuching Wood Products Sdn Bhd,2,200101509446,082-341994,admin@bakokuchingwoodproducts.com.my,2015-07-09
+E0403,Lupar Sibu Industries Sdn Bhd,2,200601001356,084-642466,hr@luparsibuindustries.com.my,2012-10-13
+E0404,Nusantara Matu Agriculture Sdn Bhd,1,201801642988,084-593415,hr@nusantaramatuagriculture.com.my,2018-12-11
+E0405,Setia Kuching Foods Sdn Bhd,2,201501665206,082-627096,admin@setiakuchingfoods.com.my,2021-06-30
+E0406,Sungai Bintulu Services Sdn Bhd,4,200001245134,013-2026297,sungaibintuluservi99@gmail.com,2023-11-01
+E0407,Baram Setia Manufacturing Sdn Bhd,2,199901819100,085-336268,admin@baramsetiamanufacturing.com.my,2015-01-19
+E0408,Bako Sibu Construction Sdn Bhd,3,201101105477,014-1634592,hr@bakosibuconstruction.com.my,2017-08-08
+E0409,Santubong Kayan Plantation Sdn Bhd,1,201001018216,084-406123,hr@santubongkayanplantation.com.my,2016-08-26
+E0410,Borneo Mukah Timber Industries Sdn Bhd,5,200101400750,084-414069,admin@borneomukahtimberindustries.com.my,2014-01-15
+E0411,Harmoni Sarikei Agro Sdn Bhd,1,200701915762,084-332580,harmonisarikeiagro69@gmail.com,2013-09-13
+E0412,Pesisir Lupar Oil Palm Sdn Bhd,1,201601817036,084-478775,admin@pesisirluparoilpalm.com.my,2016-05-31
+E0413,Delta Bako Timber Sdn Bhd,5,199901262849,086-307801,admin@deltabakotimber.com.my,2023-12-13
+E0414,Lupar Miri Hospitality Sdn Bhd,4,200401366205,085-678253,hr@luparmirihospitality.com.my,2019-12-23
+E0415,Jaya Bintulu Foods Sdn Bhd,2,200901640308,086-669437,hr@jayabintulufoods.com.my,2023-08-04
+E0416,Nusantara Kuching Wood Products Sdn Bhd,2,199701622182,082-265185,admin@nusantarakuchingwoodproducts.com.my,2016-07-11
+E0417,Lupar Bintulu Industries Sdn Bhd,2,199601313372,086-545172,hr@luparbintuluindustries.com.my,2024-02-20
+E0418,Pesisir Kanowit Wood Products Sdn Bhd,2,200501702017,084-462618,hr@pesisirkanowitwoodproducts.com.my,2015-03-30
+E0419,Lupar Kenyalang Timber Industries Sdn Bhd,5,200201808169,084-549081,luparkenyalangtimb21@gmail.com,2013-11-03
+E0420,Kenyalang Kuching Industries Sdn Bhd,2,201401795390,014-2373067,hr@kenyalangkuchingindustries.com.my,2015-04-13
+E0421,Jaya Samarahan Industries Sdn Bhd,2,200801312712,082-382907,jayasamarahanindus37@gmail.com,2021-06-17
+E0422,Baram Sinar Resources Sdn Bhd,5,200601618226,085-561515,baramsinarresource15@gmail.com,2014-01-14
+E0423,Pesisir Samarahan Foods Sdn Bhd,2,201801986040,018-0937898,admin@pesisirsamarahanfoods.com.my,2018-09-22
+E0424,Baram Bintulu Wood Products Sdn Bhd,2,200901534961,086-519931,hr@barambintuluwoodproducts.com.my,2020-03-08
+E0425,Bukit Mukah Estate Sdn Bhd,1,200901292231,084-478485,bukitmukahestate38@gmail.com,2021-05-09
+E0426,Maju Bintulu Manufacturing Sdn Bhd,2,200701850699,,admin@majubintulumanufacturing.com.my,2024-11-05
+E0427,Jaya Miri Estate Sdn Bhd,1,200501019999,019-3108268,hr@jayamiriestate.com.my,2024-08-27
+E0428,Hornbill Sibu Industries Sdn Bhd,2,201101695951,084-516079,hornbillsibuindust70@gmail.com,2023-08-11
+E0429,Lupar Sibu Plantation Sdn Bhd,1,200101858863,016-7192216,hr@luparsibuplantation.com.my,2012-07-09
+E0430,Borneo Betong Ventures Sdn Bhd,1,201201700954,083-515940,borneobetongventur3@gmail.com,2015-07-28
+E0431,Baram Bintulu Engineering Sdn Bhd,3,201101601842,086-688501,hr@barambintuluengineering.com.my,2012-05-10
+E0432,Borneo Setia Quarry Sdn Bhd,5,200601322094,018-8799389,,2014-01-15
+E0433,Gemilang Kuching Services Sdn Bhd,4,201001889363,082-212557,hr@gemilangkuchingservices.com.my,2026-05-18
+E0434,Bukit Limbang Aquafarm Sdn Bhd,1,199501841970,017-7902189,hr@bukitlimbangaquafarm.com.my,2014-07-17
+E0435,Pelita Jaya Agro Sdn Bhd,1,201101424562,016-9633318,pelitajayaagro64@gmail.com,2018-03-20
+E0436,Niah Lundu Farm Sdn Bhd,1,200101627924,082-505047,niahlundufarm95@gmail.com,2012-05-06
+E0437,Harmoni Bintulu Wood Products Sdn Bhd,2,200201823795,086-624387,hr@harmonibintuluwoodproducts.com.my,2014-01-13
+E0438,Sungai Mega Services Sdn Bhd,4,201101275043,085-468809,admin@sungaimegaservices.com.my,2019-08-27
+E0439,Mulu Miri Engineering Sdn Bhd,3,200301457370,085-383641,hr@mulumiriengineering.com.my,2013-02-04
+E0440,Borneo Hornbill Engineering Sdn Bhd,3,200501906877,082-328009,hr@borneohornbillengineering.com.my,2016-05-25
+E0441,Hornbill Mukah Quarry Sdn Bhd,5,200601568036,084-665007,admin@hornbillmukahquarry.com.my,2020-10-11
+E0442,Hornbill Bintulu Plantation Sdn Bhd,1,200901014555,086-222098,hr@hornbillbintuluplantation.com.my,2013-11-16
+E0443,Baram Miri Trading Sdn Bhd,4,201501465190,085-349197,hr@barammiritrading.com.my,2016-09-11
+E0444,Santubong Jaya Timber Industries Sdn Bhd,5,200601729112,086-255021,santubongjayatimbe48@gmail.com,2012-10-20
+E0445,Bukit Kuching Hospitality Sdn Bhd,4,200701124933,082-538615,hr@bukitkuchinghospitality.com.my,2025-03-12
+E0446,Hornbill Bintulu Manufacturing Sdn Bhd,2,201301990628,086-390747,admin@hornbillbintulumanufacturing.com.my,2015-04-06
+E0447,Batang Miri Oil Palm Sdn Bhd,1,199701353169,085-381739,admin@batangmirioilpalm.com.my,2020-08-15
+E0448,Delta Hornbill Foods Sdn Bhd,2,201101466887,086-630154,hr@deltahornbillfoods.com.my,2024-07-11
+E0449,Setia Sibu Construction Sdn Bhd,3,201701628754,084-330733,hr@setiasibuconstruction.com.my,2024-09-27
+E0450,Batang Dalat Estate Sdn Bhd,1,200101336704,084-211833,hr@batangdalatestate.com.my,2025-09-02

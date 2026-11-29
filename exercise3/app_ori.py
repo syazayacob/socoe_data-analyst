@@ -1,7 +1,8 @@
-from pathlib import Path
+from pathlib import Path  # for base_dir
 import streamlit as st
 import pandas as pd
 
+# add base_dir because app.py in exercise3 file, not in the root file
 base_dir = Path(__file__).parent
 apps = pd.read_csv(base_dir / "applications.csv")
 employers = pd.read_csv(base_dir / "employers.csv")

@@ -1,9 +1,10 @@
 import streamlit as st
 import pandas as pd
 
-apps = pd.read_csv("applications.csv")
-employers = pd.read_csv("employers.csv")
-sectors = pd.read_csv("sectors.csv")
+base_dir = Path(__file__).parent
+apps = pd.read_csv(base_dir / "applications.csv")
+employers = pd.read_csv(base_dir / "employers.csv")
+sectors = pd.read_csv(base_dir / "sectors.csv")
 df = (apps.merge(employers[["employer_id", "sector_id"]], on="employer_id")
         .merge(sectors, on="sector_id"))
 

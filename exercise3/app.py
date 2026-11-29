@@ -22,11 +22,14 @@ def load_data():
     df = (
         apps.merge(
             employers[["employer_id", "sector_id"]],
-            on="employer_id"
+            on="employer_id",
+            # preserves all application records from apps, even if employer or sector information is missing
+            how="left"
         )
         .merge(
             sectors,
-            on="sector_id"
+            on="sector_id",
+            how="left"
         )
     )
 
@@ -85,7 +88,11 @@ status = st.selectbox(
 #)
 
 # Replace missing sector names with a label
-df["sector_name"] = df["sector_name"].fillna("Unknown Sector")
+df["sector_name"] = (
+    df["sector_name"]
+    .replace(r"^\s*$", pd.NA, regex=True)
+    .fillna("Unknown Sector")
+)
 
 sector_options = sorted(df["sector_name"].unique().tolist())
 

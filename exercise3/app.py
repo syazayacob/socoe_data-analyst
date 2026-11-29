@@ -22,14 +22,11 @@ def load_data():
     df = (
         apps.merge(
             employers[["employer_id", "sector_id"]],
-            on="employer_id",
-            # preserves all application records from apps, even if employer or sector information is missing
-            how="left"
+            on="employer_id"
         )
         .merge(
             sectors,
-            on="sector_id",
-            how="left"
+            on="sector_id"
         )
     )
 
@@ -83,18 +80,9 @@ status = st.selectbox(
 # ----------------------------------------------------------------
 
 # excludes missing sector names from the sector selection options
-#sector_options = sorted(
-#    df["sector_name"].dropna().astype(str).unique().tolist()
-#)
-
-# Replace missing sector names with a label
-df["sector_name"] = (
-    df["sector_name"]
-    .replace(r"^\s*$", pd.NA, regex=True)
-    .fillna("Unknown Sector")
+sector_options = sorted(
+    df["sector_name"].dropna().astype(str).unique().tolist()
 )
-
-sector_options = sorted(df["sector_name"].unique().tolist())
 
 selected_sectors = st.multiselect(
     "Select Sector(s)",
@@ -107,9 +95,7 @@ selected_sectors = st.multiselect(
 # Filter Applications
 # --------------------------------------------------
 
-filtered = df[
-    # add first line for unknown sector
-    (df["status"].notna()) & 
+filtered = df[ 
     (df["status"].astype("string") == status) &
     (df["sector_name"].isin(selected_sectors))
 ]

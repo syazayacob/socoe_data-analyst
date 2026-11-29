@@ -60,6 +60,7 @@ st.write("View and filter applications by status and sector.")
 # Status Filter
 # --------------------------------------------------
 
+# .dropna() excludes missing statuses from the dropdown options. It does not remove those records from the original df
 status_options = sorted(
     df["status"].dropna().astype(str).unique().tolist()
 )
@@ -78,9 +79,15 @@ status = st.selectbox(
 # Sector Filter (2. Add a filter to select one or more sectors)
 # ----------------------------------------------------------------
 
-sector_options = sorted(
-    df["sector_name"].dropna().astype(str).unique().tolist()
-)
+# excludes missing sector names from the sector selection options
+#sector_options = sorted(
+#    df["sector_name"].dropna().astype(str).unique().tolist()
+#)
+
+# Replace missing sector names with a label
+df["sector_name"] = df["sector_name"].fillna("Unknown Sector")
+
+sector_options = sorted(df["sector_name"].unique().tolist())
 
 selected_sectors = st.multiselect(
     "Select Sector(s)",
@@ -94,6 +101,8 @@ selected_sectors = st.multiselect(
 # --------------------------------------------------
 
 filtered = df[
+    # add first line for unknown sector
+    (df["status"].notna()) & 
     (df["status"].astype("string") == status) &
     (df["sector_name"].isin(selected_sectors))
 ]
@@ -116,6 +125,7 @@ st.metric(
 
 st.subheader("Applications by Month")
 
+# excludes records with missing submission months from the monthly chart because they cannot be grouped into a valid month
 monthly_applications = (
     filtered.dropna(subset=["month"])
     .groupby("month")
